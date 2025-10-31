@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizza Delivery</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff7f0;
+      color: #333;
+    }
+
+    /* ---------- Navbar ---------- */
+    header {
+      background-color: #e63946;
+      color: white;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav {
+      width: 90%;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      font-size: 1.8em;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li {
+      margin-left: 25px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #fcd34d;
+    }
+
+    /* ---------- Hero Section ---------- */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=1000&q=80') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+    }
+
+    .hero h2 {
+      font-size: 2.8em;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.1em;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: #fcd34d;
+      color: #e63946;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fff;
+    }
+
+    /* ---------- Menu Section ---------- */
+    .menu {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .menu h2 {
+      color: #e63946;
+      margin-bottom: 40px;
+      font-size: 2em;
+    }
+
+    .menu-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .pizza-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      width: 280px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .pizza-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .pizza-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .pizza-card h3 {
+      color: #e63946;
+      margin: 10px 0 5px;
+    }
+
+    .pizza-card p {
+      font-size: 0.95em;
+      padding: 0 10px;
+      color: #555;
+    }
+
+    .pizza-card span {
+      display: block;
+      font-weight: bold;
+      margin: 10px 0;
+      color: #333;
+    }
+
+    /* ---------- Delivery Section ---------- */
+    .delivery {
+      background: #fcd34d;
+      color: #333;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .delivery h2 {
+      margin-bottom: 15px;
+    }
+
+    .delivery p {
+      font-size: 1.1em;
+      margin-bottom: 20px;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background: #e63946;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      nav ul li {
+        margin: 10px 0;
+      }
+
+      .hero h2 {
+        font-size: 2em;
+      }
+
+      .menu-items {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ---------- Navbar ---------- -->
+  <header>
+    <nav>
+      <h1>🍕 PizzaDelight</h1>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#delivery">Delivery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ---------- Hero Section ---------- -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Hot, Fresh & Delicious Pizzas</h2>
+      <p>Order your favorite pizza now and get it delivered in 30 minutes or less!</p>
+      <a href="#menu" class="btn">Order Now</a>
+    </div>
+  </section>
+
+  <!-- ---------- Menu Section ---------- -->
+  <section class="menu" id="menu">
+    <h2>Our Best Pizzas</h2>
+    <div class="menu-items">
+      <div class="pizza-card">
+        <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=500&q=80" alt="Margherita Pizza">
+        <h3>Margherita</h3>
+        <p>Classic cheese & tomato pizza with fresh basil.</p>
+        <span>₹299</span>
+      </div>
+
+      <div class="pizza-card">
+        <img src="./pizza4.jpg" alt="Pepperoni Pizza">
+        <h3>Pepperoni</h3>
+        <p>Loaded with pepperoni slices and mozzarella cheese.</p>
+        <span>₹399</span>
+      </div>
+
+      <div class="pizza-card">
+        <img src="./pizza2.jpg" alt="Veggie Pizza">
+        <h3>Veggie Supreme</h3>
+        <p>Loaded with onions, capsicum, mushrooms, and olives.</p>
+        <span>₹349</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Delivery Section ---------- -->
+  <section class="delivery" id="delivery">
+    <h2>Fast Delivery 🚚</h2>
+    <p>We deliver your pizza hot and fresh, right to your doorstep — within 30 minutes!</p>
+    <a href="#menu" class="btn">Order Now</a>
+  </section>
+
+  <!-- ---------- Footer ---------- -->
+  <footer id="contact">
+    © 2025 PizzaDelight | Designed with ❤️ by Bhagvati Makne
+  </footer>
+
+</body>
+</html>
